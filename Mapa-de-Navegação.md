@@ -45,9 +45,10 @@ Algumas dicas simples sobre como jogar o jogo, os elemntos se mantem os mesmos d
 
 <div>
 
-A tela com maior diferencial é a de Trilha sonora onde iremos tocar a musica MUTE CITY como referencia das musicas do jogo
+A tela com maior diferencial é a de Trilha sonora onde iremos tocar a musica MUTE CITY como referencia das musicas do jogo, usamos um sistema parcido com os de Music Player, com o AudioPlayer e um IconButton para iniciar e recomeçar a musica
 
-![image](https://github.com/BryanHGRoc/Prototipo_F-Zero/assets/127855127/2dd1f5a2-1e50-440b-b3df-1d64740136be)
+![image](https://github.com/BryanHGRoc/Prototipo_F-Zero/assets/127855127/9c9fe91c-5074-47cb-9898-ace83ec8ea1d)
+
 
 Usamos um sistema parcido com os de Music Player, com o AudioPlayer e um IconButton para iniciar e recomeçar a musica
 </div>
