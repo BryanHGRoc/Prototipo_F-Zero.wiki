@@ -1,3 +1,5 @@
+<H2>TELA HOME </H2>
+<div>
 Ao abrir o Aplicativo entramos na tela de Home descrita abaixo
 
 ![image](https://github.com/BryanHGRoc/Prototipo_F-Zero/assets/127855127/ceb18aeb-e8d5-4fc6-805e-88e61e3428e0)
@@ -8,7 +10,7 @@ Ao abrir o Aplicativo entramos na tela de Home descrita abaixo
  - Dicas
  - Trilha Sonora
  - Historia
-
+</div>
 <H2> TELA JOGO </H2>
 <div>
 Nessa tela contamos sobre as plataformas onde o jogo era jogado 
