@@ -49,8 +49,6 @@ A tela com maior diferencial é a de Trilha sonora onde iremos tocar a musica MU
 
 ![image](https://github.com/BryanHGRoc/Prototipo_F-Zero/assets/127855127/9c9fe91c-5074-47cb-9898-ace83ec8ea1d)
 
-
-Usamos um sistema parcido com os de Music Player, com o AudioPlayer e um IconButton para iniciar e recomeçar a musica
 </div>
 
 <H2> HISTÓRIA </H2>
