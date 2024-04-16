@@ -20,8 +20,11 @@ Nessa tela contamos sobre as plataformas onde o jogo era jogado
 Utilizamos outra Appbar na parte de cima com um Icon e um IconButton a esquerta para voltar para a tela de Home, Na parte central da tela temos um Widget de Text centralizado onde estão as plataformas onde o jogo foi lançado.
 </div>
 
-
+<H2> DESENVOLVEDORA </H3>
 
 <div>
+
+
+</div>
 
 
