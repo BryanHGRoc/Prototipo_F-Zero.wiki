@@ -19,7 +19,9 @@ Nessa tela contamos sobre as plataformas onde o jogo era jogado
 
 Utilizamos outra Appbar na parte de cima com um Icon e um IconButton a esquerda para voltar para a tela de Home, Na parte central da tela temos um Widget de Text centralizado onde estão as plataformas onde o jogo foi lançado.
 </div>
-<H2> DESENVOLVEDORA </H3>
+
+<H2> DESENVOLVEDORA </H2>
+
 <div>
 
 Abaixo está as desenvolvedoras que distribuiram e fizeram o jogo F-Zero e aqui usaremos os mesmos elementos da TELA JOGO, text, Icon e IconButton, com uma diferença em um divisão de Text, tendo um texto para a data de lançamento.
