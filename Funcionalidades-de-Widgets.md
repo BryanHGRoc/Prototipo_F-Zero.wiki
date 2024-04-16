@@ -17,5 +17,5 @@
 <H3> <DIV> AppBar </DIV> </H3> 
  Um widget usado para exibir uma barra de aplicativo na parte superior da tela, muitas vezes contendo o título da página e botões de ação.
 
-<H3> <DIV> flutter_sound </DIV> </H3> 
+<H3> <DIV> Flutter_sound </DIV> </H3> 
 Um widget de som no Flutter é uma ferramenta que permite reproduzir áudio em um aplicativo 
