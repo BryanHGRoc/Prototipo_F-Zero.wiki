@@ -11,6 +11,15 @@ Ao abrir o Aplicativo entramos na tela de Home descrita abaixo
 
 <H2> TELA JOGO </H2>
 <div>
-Nessa tela 
+Nessa tela contamos sobre as plataformas onde o jogo era jogado 
 
+![image](https://github.com/BryanHGRoc/Prototipo_F-Zero/assets/127855127/23cfe291-bc39-4a63-8353-904771e9eeb0)
+
+Utilizamos outra Appbar na parte de cima com um Icon e um IconButton a esquerta para voltar para a tela de Home, Na parte central da tela temos um Widget de Text centralizado onde estão as plataformas onde o jogo foi lançado.
 </div>
+
+
+
+<div>
+
+
