@@ -17,5 +17,6 @@ https://drive.google.com/drive/folders/16oh36s3hzJU1dI10TJzaoXtYb43SaVG3?usp=sha
 
 # VÍDEO DO APP
 
-https://github.com/BryanHGRoc/Prototipo_F-Zero/assets/127855127/1d0a0023-8594-4dee-b6f5-ce348398e68d
+https://github.com/BryanHGRoc/Prototipo_F-Zero/assets/127855127/775791c8-2576-4e35-951d-8b4e6cb9407c
+
 
