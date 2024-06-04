@@ -11,6 +11,8 @@ Somos alunos do 3° ano do curso de desenvolvimento de jogos digiais da ETEC Bas
 
 Bryan Henrique Gomes Rocha
 
-Gabriel Toledo Duarte
+Gabriel Toledo Duarte (Saiu)
+
+Cauã Magalhães Leão
 
 </DIV>
