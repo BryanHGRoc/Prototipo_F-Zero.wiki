@@ -19,3 +19,12 @@
 
 <H3> <DIV> Flutter_sound </DIV> </H3> 
 Um widget de som no Flutter é uma ferramenta que permite reproduzir áudio em um aplicativo 
+
+<H3> <DIV> BottomBar </DIV> </H3>
+Uma barra simples na parte inferior da tela que permite alternar entre diferentes rotas.
+
+<H3> <DIV> RadialGradient </DIV> </H3>
+Um widget que forma um degradê de cores em forma circular.
+
+<H3> <DIV> Shadow </DIV> </H3>
+Adiciona uma sombra no texto.
