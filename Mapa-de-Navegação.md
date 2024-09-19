@@ -9,6 +9,7 @@ Ao abrir o Aplicativo entramos na tela de Home descrita abaixo
  - Dicas
  - Trilha Sonora
  - Historia
+ - Personagens
 </div>
 <H2> TELA JOGO </H2>
 <div>
@@ -60,4 +61,5 @@ Contamos um pouco sobre a história de F-Zero através de um Text e mantivemos o
 
 </div>
 
+## PERSONAGENS
 
