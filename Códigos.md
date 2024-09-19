@@ -404,7 +404,7 @@ class StoryScreen extends StatelessWidget {
 
 # Tela Jogo
 ```Dart
-import 'dart:html'; // Importa bibliotecas nativas do Dart para web (não usada diretamente neste código)
+import 'dart:html'; // Importa bibliotecas nativas do Dart para web
 
 import 'package:flutter/material.dart'; // Importa o pacote Flutter para criar a interface do usuário
 
