@@ -1,4 +1,4 @@
-## QUEM SOMOS 
+## Quem somos
 Somos alunos do 3° ano do curso de desenvolvimento de jogos digiais da ETEC Basilides de Godoy
 
 
